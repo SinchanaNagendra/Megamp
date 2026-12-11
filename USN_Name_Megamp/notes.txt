@@ -1,0 +1,16 @@
+Battery Warranty Claims Dashboard
+Scope and AI usage notes
+
+Scope for further improvement
+- Add local or cloud persistence so claim changes remain after a page refresh.
+- Add create/edit claim forms with field validation and duplicate serial checks.
+- Add authentication and role-based access for inspectors, approvers, and administrators.
+- Add audit history for status changes, including the user and timestamp.
+- Add pagination and server-side search for larger claim volumes.
+- Add evidence uploads, photos, inspection remarks, and approval/rejection reasons.
+- Add date-range filters, CSV/PDF export, and richer dashboard charts.
+- Add automated unit and browser tests plus accessibility and keyboard-navigation testing.
+
+AI tools used
+- GitHub Copilot (OpenAI/Copilot SDK) assisted with generating the dashboard structure,
+  styling, sample data logic, deliverable formatting, and verification.
